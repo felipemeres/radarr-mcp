@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "radarr": {
+      "command": "python",
+      "args": ["/data/data/com.termux/files/home/radarr-mcp.py"],
+      "env": {
+        "RADARR_URL": "http://localhost:7878",
+        "RADARR_API_KEY": "your_api_key_here"
+      }
+    }
+  }
+}
